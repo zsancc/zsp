@@ -1,0 +1,26 @@
+# Build outputs
+release/
+*.exe
+*.apk
+*.aab
+*.so
+*.syso
+*.jks
+*.keystore
+
+# Third-party build-time checkouts (prepared by scripts/prepare-mihomo-mirai.ps1)
+third_party/
+
+# Android / Gradle local artifacts
+android/.gradle/
+android/.kotlin/
+android/local.properties
+android/build/
+android/app/build/
+android/app/src/main/jniLibs/
+
+# IDE & OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
